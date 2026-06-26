@@ -82,6 +82,11 @@ main {
   width: 50%;
   border-radius: 20px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: all 0.8s ease-in-out;
+}
+.main-img:hover {
+  border-radius: 150px;
+  transform: rotate(360deg);
 }
 
 .img-container {
@@ -103,6 +108,7 @@ main {
   right: 5%;
   bottom: 8%;
   transform: rotate(-10deg);
+  transition: 60s;
 }
 
 .sparkle-2 {
@@ -114,6 +120,11 @@ main {
   right: 5%;
   bottom: 5%;
   transform: rotate(15deg);
+  transition: 60s;
+}
+
+.rotate {
+  transform: rotate(3600deg);
 }
 
 footer {
@@ -132,6 +143,9 @@ footer-text {
 
 :root {
   height: 100%;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
 }
 
 body {
