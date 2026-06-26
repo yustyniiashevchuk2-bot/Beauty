@@ -1,0 +1,43 @@
+header
+  height: 20%
+  display: flex
+  justify-content: center
+  align-items: center
+  background-color: $mint-main 
+  padding: 20px
+
+.logo
+  height:80%
+  border-radius: 50%
+
+.nav
+  display: flex
+  gap: 50px
+  list-style: none
+
+  &-item
+    font-size: 20px
+    position: relative
+
+    &:after
+      content: ''
+      position: absolute
+      bottom: -5px
+      left: 0
+      opacity: 0
+      width: 0
+      height: 2px
+      background-color: $pink-accent 
+      transition: all .5s
+
+    &:hover:after
+      opacity: 1
+      width: 100%
+
+  &-link
+    text-decoration: none
+    color: $text-dark 
+
+    &:hover
+      color: $pink-accent 
+      transition: color 0.5s

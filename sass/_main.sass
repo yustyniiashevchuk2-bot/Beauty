@@ -1,0 +1,58 @@
+main
+  position: relative
+  display: flex
+  height: 80%
+  align-items: center 
+  padding: 50px
+  
+  
+
+.column
+  display: flex
+  flex-direction: column
+  align-items: center
+  width: 50%
+  padding: 40px
+
+.main-title
+  font-size: 42px
+  color: $text-dark
+  margin-bottom: 20px
+
+.main-article
+  font-size: 18px
+  line-height: 1.6
+  color: $text-dark
+  padding: 40px
+
+.main-img
+  width: 50%
+  border-radius: 20px 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) 
+
+.img-container
+  position: relative
+
+.decor-sparkle
+  position: absolute
+  z-index: 5
+  pointer-events: none 
+ 
+@mixin sparkle($w:25px, $h:25px, $f:red, $t:15%, $l:8%, $r:5%, $b:8%, $tr:rotate(-10deg) )
+  width: $w
+  height: $h
+  fill: $f
+  top: $t
+  left: $l
+  right: $r
+  bottom: $b
+  transform: $tr
+  
+
+.sparkle-1
+  @include sparkle(60px, 60px, #a5f1d7)
+  
+.sparkle-2
+  @include sparkle(40px, 40px, #fbcbc9, _, _,5%, 5%,rotate(15deg))
+  
+

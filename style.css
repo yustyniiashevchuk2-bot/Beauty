@@ -1,0 +1,152 @@
+body {
+  background-color: #ffe1e1;
+}
+
+header {
+  height: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8cece;
+  padding: 20px;
+}
+
+.logo {
+  height: 80%;
+  border-radius: 50%;
+}
+
+.nav {
+  display: flex;
+  gap: 50px;
+  list-style: none;
+}
+.nav-item {
+  font-size: 20px;
+  position: relative;
+}
+.nav-item:after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  opacity: 0;
+  width: 0;
+  height: 2px;
+  background-color: #c2ffe3;
+  transition: all 0.5s;
+}
+.nav-item:hover:after {
+  opacity: 1;
+  width: 100%;
+}
+.nav-link {
+  text-decoration: none;
+  color: #2c2523;
+}
+.nav-link:hover {
+  color: #c2ffe3;
+  transition: color 0.5s;
+}
+
+main {
+  position: relative;
+  display: flex;
+  height: 80%;
+  align-items: center;
+  padding: 50px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+  padding: 40px;
+}
+
+.main-title {
+  font-size: 42px;
+  color: #2c2523;
+  margin-bottom: 20px;
+}
+
+.main-article {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #2c2523;
+  padding: 40px;
+}
+
+.main-img {
+  width: 50%;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.img-container {
+  position: relative;
+}
+
+.decor-sparkle {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.sparkle-1 {
+  width: 60px;
+  height: 60px;
+  fill: #a5f1d7;
+  top: 15%;
+  left: 8%;
+  right: 5%;
+  bottom: 8%;
+  transform: rotate(-10deg);
+}
+
+.sparkle-2 {
+  width: 40px;
+  height: 40px;
+  fill: #fbcbc9;
+  top: _;
+  left: _;
+  right: 5%;
+  bottom: 5%;
+  transform: rotate(15deg);
+}
+
+footer {
+  height: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fbcbc9;
+}
+footer-text {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  color: #2c2523;
+  font-weight: 400;
+}
+
+:root {
+  height: 100%;
+}
+
+body {
+  background-color: #ffe1e1;
+  color: #2c2523;
+  margin: 0;
+  height: 100%;
+  font-family: "Montserrat", sans-serif;
+}
+
+.main-title {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+}
+
+.main-article, body {
+  font-family: "Montserrat", sans-serif;
+}/*# sourceMappingURL=style.css.map */
