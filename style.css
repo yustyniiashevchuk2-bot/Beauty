@@ -9,6 +9,7 @@ header {
   align-items: center;
   background-color: #f8cece;
   padding: 20px;
+  gap: 20px;
 }
 
 .logo {
@@ -47,6 +48,12 @@ header {
 .nav-link:hover {
   color: #c2ffe3;
   transition: color 0.5s;
+}
+
+.theme-toggle {
+  width: 20px;
+  height: 20px;
+  background: blue;
 }
 
 main {
@@ -123,8 +130,24 @@ main {
   transition: 60s;
 }
 
+.sparkle-3 {
+  width: 25px;
+  height: 25px;
+  fill: red;
+  top: 15%;
+  left: 8%;
+  right: 5%;
+  bottom: 8%;
+  transform: rotate(-10deg);
+  transition: 60s;
+}
+
 .rotate {
   transform: rotate(3600deg);
+}
+
+.rotate-reverse {
+  transform: rotate(-3600deg);
 }
 
 footer {
@@ -154,6 +177,15 @@ body {
   margin: 0;
   height: 100%;
   font-family: "Montserrat", sans-serif;
+}
+body.blue-theme {
+  color: pink;
+}
+body.blue-theme * {
+  color: pink;
+}
+body.blue-theme .header {
+  background: #0d00ff !important;
 }
 
 .main-title {

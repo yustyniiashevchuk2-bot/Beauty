@@ -2,10 +2,8 @@ main
   position: relative
   display: flex
   height: 80%
-  align-items: center 
+  align-items: center
   padding: 50px
-  
-  
 
 .column
   display: flex
@@ -27,15 +25,13 @@ main
 
 .main-img
   width: 50%
-  border-radius: 20px 
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) 
+  border-radius: 20px
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5)
   transition: all .8s ease-in-out
 
   &:hover
     border-radius: 150px
     transform: rotate(360deg)
-
-
 
 .img-container
   position: relative
@@ -43,9 +39,9 @@ main
 .decor-sparkle
   position: absolute
   z-index: 5
-  pointer-events: none 
- 
-@mixin sparkle($w:25px, $h:25px, $f:red, $t:15%, $l:8%, $r:5%, $b:8%, $tr:rotate(-10deg) )
+  pointer-events: none
+
+@mixin sparkle($w:25px, $h:25px, $f:red, $t:15%, $l:8%, $r:5%, $b:8%, $tr:rotate(-10deg))
   width: $w
   height: $h
   fill: $f
@@ -54,15 +50,21 @@ main
   right: $r
   bottom: $b
   transform: $tr
-  
 
 .sparkle-1
   @include sparkle(60px, 60px, #a5f1d7)
   transition: 60s
-  
+
 .sparkle-2
   @include sparkle(40px, 40px, #fbcbc9, _, _,5%, 5%,rotate(15deg))
   transition: 60s
 
+.sparkle-3
+  @include sparkle()
+  transition: 60s
+
 .rotate
   transform: rotate(3600deg)
+
+.rotate-reverse
+  transform: rotate(-3600deg)
